@@ -455,9 +455,10 @@
     "Crypto": 10
   },
   "2026-12-05": {
-    "total": 103,
+    "total": 104,
     "Other": 87,
     "AI": 12,
-    "Crypto": 4
+    "Crypto": 4,
+    "Animal": 1
   }
 }
