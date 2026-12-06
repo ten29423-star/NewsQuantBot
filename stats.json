@@ -462,8 +462,9 @@
     "Animal": 4
   },
   "2026-12-06": {
-    "total": 5,
-    "Other": 4,
-    "Animal": 1
+    "total": 18,
+    "Other": 14,
+    "Animal": 2,
+    "AI": 2
   }
 }
