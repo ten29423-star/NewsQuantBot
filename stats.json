@@ -539,7 +539,8 @@
     "Crypto": 10
   },
   "2026-12-17": {
-    "total": 1,
-    "Crypto": 1
+    "total": 2,
+    "Crypto": 1,
+    "Other": 1
   }
 }
